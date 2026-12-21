@@ -948,6 +948,16 @@ summary>*{min-width:0}
 /* === Disney show times: one chronological timeline (same rail as
        the itinerary tl2, compact nodes). ★ main / alt / dim / clash. === */
 ol.timeline.tl2.show-tl{margin:12px 0 2px}
+/* 今日重點: one time + one short line per row, details live in the folds below */
+ol.timeline.tl2.today-tl{margin:12px 2px 0}
+ol.timeline.tl2.today-tl::before{left:67px;top:8px;bottom:10px}
+ol.timeline.tl2.today-tl>li{grid-template-columns:58px 20px minmax(0,1fr);padding-bottom:11px}
+ol.timeline.tl2.today-tl>li:last-child{padding-bottom:2px}
+.today-tl .tl-when{padding-top:1px;padding-right:8px;font-size:14.5px;color:#d81b60}
+.today-tl .tl-when.soft{color:#3d5a74}
+.today-tl .tl-dot{margin-top:4px;width:12px;height:12px}
+.today-tl .tl-dot.small{margin-top:6px}
+.today-txt{font-size:15.5px;font-weight:900;line-height:1.45;min-width:0}
 ol.timeline.tl2.show-tl>li{padding-bottom:10px}
 ol.timeline.tl2.show-tl>li:last-child{padding-bottom:4px}
 .show-tl .tl-when{padding-top:9px;color:var(--muted)}
@@ -1603,15 +1613,20 @@ li.is-dim .show-name .show-info,li.is-off .show-name .show-info{color:#c3bcd2}
 
     <div class="card" style="margin-bottom:14px">
       <h3 style="font-size:17px;margin:0">⭐ 今日重點</h3>
-      <ul class="ds-list">
-        <li><b>05:50 出發</b>（早餐前一晚買好帶著吃）→ 約 <b>07:00–07:10</b> 到停車場大樓 1 樓安檢，再到<b>北入口</b>排隊（南入口停用，別走錯）</li>
-        <li><b>09:00 開園</b>（可能提前放行）→ 一入園立刻 App 買 DPA、抽 Entry Request，不要等 09:00</li>
-        <li><b>上午</b>先衝夢幻泉鄉（冰雪之旅、彼得潘、天燈盛會），再翱翔：夢幻奇航</li>
-        <li><b>14:00</b> Sparkling Jubilee Celebration 港灣秀 → <b>14:30 Horizon Bay 午餐</b>（已訂・全員準時到；上午先吃點心墊肚子）</li>
-        <li><b>下午</b>設施自由玩，照 App 排隊時間往回玩</li>
-        <li>備選秀（有空再看）：<b>Dance the Globe! 16:55</b>／<b>Dreams Take Flight 17:20 或 18:45</b>（室內，休息吹暖氣）</li>
-        <li><b>夜間投影＋20:25 煙火</b> Sky Full of Colors（地中海港灣邊）→ <b>21:00</b> 閉園，原路回入谷</li>
-      </ul>
+      <ol class="timeline tl2 today-tl">
+        <li class="tl-node"><span class="tl-when"><span class="tl-clock">05:50</span></span><span class="tl-dot" aria-hidden="true"></span><div class="today-txt">從民宿出發</div></li>
+        <li class="tl-node"><span class="tl-when"><span class="tl-clock">07:10</span></span><span class="tl-dot" aria-hidden="true"></span><div class="today-txt">左右到北入口排隊</div></li>
+        <li class="tl-node"><span class="tl-when"><span class="tl-clock">09:00</span></span><span class="tl-dot" aria-hidden="true"></span><div class="today-txt">開園，立刻搶 Pass</div></li>
+        <li class="tl-node"><span class="tl-when soft"><span class="tl-clock">上午</span></span><span class="tl-dot small" aria-hidden="true"></span><div class="today-txt">先衝夢幻泉鄉</div></li>
+        <li class="tl-node"><span class="tl-when"><span class="tl-clock">14:00</span></span><span class="tl-dot" aria-hidden="true"></span><div class="today-txt">港灣秀 ★</div></li>
+        <li class="tl-node"><span class="tl-when"><span class="tl-clock">14:30</span></span><span class="tl-dot" aria-hidden="true"></span><div class="today-txt">Horizon Bay 午餐 ★已訂</div></li>
+        <li class="tl-node"><span class="tl-when soft"><span class="tl-clock">下午</span></span><span class="tl-dot small" aria-hidden="true"></span><div class="today-txt">設施自由玩</div></li>
+        <li class="tl-node is-alt"><span class="tl-when"><span class="tl-clock">16:55</span></span><span class="tl-dot" aria-hidden="true"></span><div class="today-txt">備選：Dance the Globe!</div></li>
+        <li class="tl-node is-alt"><span class="tl-when"><span class="tl-clock">17:20</span></span><span class="tl-dot" aria-hidden="true"></span><div class="today-txt">備選：Dreams Take Flight</div></li>
+        <li class="tl-node"><span class="tl-when soft"><span class="tl-clock">晚上</span></span><span class="tl-dot small" aria-hidden="true"></span><div class="today-txt">夜間投影</div></li>
+        <li class="tl-node"><span class="tl-when"><span class="tl-clock">20:25</span></span><span class="tl-dot" aria-hidden="true"></span><div class="today-txt">煙火 ★</div></li>
+        <li class="tl-node"><span class="tl-when"><span class="tl-clock">21:00</span></span><span class="tl-dot" aria-hidden="true"></span><div class="today-txt">閉園，回入谷</div></li>
+      </ol>
     </div>
 
     <div class="ds-alert">
@@ -1648,7 +1663,7 @@ li.is-dim .show-name .show-info,li.is-off .show-name .show-info{color:#c3bcd2}
     <details class="fold" name="one-open"><summary><span>🍽️ 餐廳：已訂午餐＋不用訂位的</span><span class="chev">▾ 點開</span></summary>
       <div class="fold-body">
         <div class="rest-item">
-          <div class="rname">Horizon Bay Restaurant（地平線海灣餐廳・發現港） <span class="hot">★ 已訂 14:30</span></div>
+          <div class="rname"><a class="place-link" href="https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%B3%E3%83%99%E3%82%A4%E3%83%BB%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E6%9D%B1%E4%BA%AC%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%82%B7%E3%83%BC" target="_blank" rel="noopener">📍 Horizon Bay Restaurant（地平線海灣餐廳・發現港）</a> <span class="hot">★ 已訂 14:30</span></div>
           <div class="rest-facts">
             <div><span class="k">吃什麼</span><span class="v">西式排餐・自助取餐：拿托盤選菜、櫃檯結帳。招牌香辣烤雞、烤牛肉、炸海鮮拼盤</span></div>
             <div><span class="k">價位</span><span class="v">主餐 <b>¥1,250–2,380</b>；25 週年特別套餐 <b>¥2,840</b>（12/26 起換新版，內容以當天官方為準）</span></div>
@@ -1671,14 +1686,14 @@ li.is-dim .show-name .show-info,li.is-off .show-name .show-info{color:#c3bcd2}
 
         <p style="margin:12px 0 0;font-size:14px;line-height:1.65"><b>不用訂位的平價餐廳與點心</b>（上午墊肚子、晚餐也可吃；手機點餐＝入園後 App 選店＋時段先付款，到時按「I'm Here」取餐）</p>
         <ul class="ds-list">
-          <li><b>Café Portofino</b><span class="area">地中海港灣</span><p>烤雞、烤牛肉主餐約 ¥1,850–2,000｜現場排</p></li>
-          <li><b>Zambini Brothers'</b><span class="area">地中海港灣</span><p>義大利麵 ¥1,200、披薩 ¥750–1,400，出餐快｜手機點餐</p></li>
-          <li><b>Nautilus Galley</b><span class="area">神秘島</span><p>餃子狗 ¥600，上午墊肚子首選｜手機點餐</p></li>
-          <li><b>Vulcania</b><span class="area">神秘島</span><p>中華料理 ¥980–1,480，冬天吃熱的｜現場排</p></li>
-          <li><b>Casbah Food Court</b><span class="area">阿拉伯海岸</span><p>咖哩飯 ¥890–1,200，全園最平價正餐之一｜手機點餐</p></li>
-          <li><b>Miguel's El Dorado Cantina</b><span class="area">失落河三角洲</span><p>墨西哥輕食 ¥600–950、套餐 ¥1,140–1,440｜手機點餐</p></li>
-          <li><b>Yucatan Base Camp Grill</b><span class="area">失落河三角洲</span><p>尤卡坦飯碗套餐 ¥1,580–1,630，吃得飽｜手機點餐</p></li>
-          <li><b>The Snuggly Duckling 小鴨酒館</b><span class="area">夢幻泉鄉</span><p>漢堡套餐 ¥1,440–1,490｜只能手機點餐</p></li>
+          <li><b><a class="place-link" href="https://www.google.com/maps/place/%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%9D%E3%83%AB%E3%83%88%E3%83%95%E3%82%A3%E3%83%BC%E3%83%8E/data=!4m2!3m1!1s0x60187d11d6b723cb:0x45e3ce77e01a6398" target="_blank" rel="noopener">📍 Café Portofino</a></b><span class="area">地中海港灣</span><p>烤雞、烤牛肉主餐約 ¥1,850–2,000｜現場排</p></li>
+          <li><b><a class="place-link" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B6%E3%83%B3%E3%83%93%E3%83%BC%E3%83%8B%E3%83%BB%E3%83%96%E3%83%A9%E3%82%B6%E3%83%BC%E3%82%BA%E3%83%BB%E3%83%AA%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E3%83%86%20%E6%9D%B1%E4%BA%AC%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%82%B7%E3%83%BC" target="_blank" rel="noopener">📍 Zambini Brothers'</a></b><span class="area">地中海港灣</span><p>義大利麵 ¥1,200、披薩 ¥750–1,400，出餐快｜手機點餐</p></li>
+          <li><b><a class="place-link" href="https://www.google.com/maps/search/?api=1&query=%E3%83%8E%E3%83%BC%E3%83%81%E3%83%A9%E3%82%B9%E3%82%AE%E3%83%A3%E3%83%AC%E3%83%BC%20%E6%9D%B1%E4%BA%AC%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%82%B7%E3%83%BC" target="_blank" rel="noopener">📍 Nautilus Galley</a></b><span class="area">神秘島</span><p>餃子狗 ¥600，上午墊肚子首選｜手機點餐</p></li>
+          <li><b><a class="place-link" href="https://www.google.com/maps/search/?api=1&query=%E3%83%B4%E3%82%A9%E3%83%AB%E3%82%B1%E3%82%A4%E3%83%8B%E3%82%A2%E3%83%BB%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E6%9D%B1%E4%BA%AC%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%82%B7%E3%83%BC" target="_blank" rel="noopener">📍 Vulcania</a></b><span class="area">神秘島</span><p>中華料理 ¥980–1,480，冬天吃熱的｜現場排</p></li>
+          <li><b><a class="place-link" href="https://www.google.com/maps/place/%E3%82%AB%E3%82%B9%E3%83%90%E3%83%BB%E3%83%95%E3%83%BC%E3%83%89%E3%82%B3%E3%83%BC%E3%83%88/data=!4m2!3m1!1s0x60187d1ba6e3cacd:0x72e2e89a32d4cdcb" target="_blank" rel="noopener">📍 Casbah Food Court</a></b><span class="area">阿拉伯海岸</span><p>咖哩飯 ¥890–1,200，全園最平價正餐之一｜手機點餐</p></li>
+          <li><b><a class="place-link" href="https://www.google.com/maps/search/?api=1&query=%E3%83%9F%E3%82%B2%E3%83%AB%E3%82%BA%E3%83%BB%E3%82%A8%E3%83%AB%E3%83%89%E3%83%A9%E3%83%89%E3%83%BB%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%83%8A%20%E6%9D%B1%E4%BA%AC%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%82%B7%E3%83%BC" target="_blank" rel="noopener">📍 Miguel's El Dorado Cantina</a></b><span class="area">失落河三角洲</span><p>墨西哥輕食 ¥600–950、套餐 ¥1,140–1,440｜手機點餐</p></li>
+          <li><b><a class="place-link" href="https://www.google.com/maps/place/%E3%83%A6%E3%82%AB%E3%82%BF%E3%83%B3%E3%83%BB%E3%83%99%E3%83%BC%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BB%E3%82%B0%E3%83%AA%E3%83%AB/data=!4m2!3m1!1s0x60187d102b79f70f:0xb2427f86a2be57b8" target="_blank" rel="noopener">📍 Yucatan Base Camp Grill</a></b><span class="area">失落河三角洲</span><p>尤卡坦飯碗套餐 ¥1,580–1,630，吃得飽｜手機點餐</p></li>
+          <li><b><a class="place-link" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%8A%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%80%E3%83%83%E3%82%AF%E3%83%AA%E3%83%B3%E3%82%B0%20%E6%9D%B1%E4%BA%AC%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%82%B7%E3%83%BC" target="_blank" rel="noopener">📍 The Snuggly Duckling 小鴨酒館</a></b><span class="area">夢幻泉鄉</span><p>漢堡套餐 ¥1,440–1,490｜只能手機點餐</p></li>
         </ul>
         <div class="sources"><a href="https://www.tokyodisneyresort.jp/en/tds/restaurant/list.html" target="_blank" rel="noopener">🍽️ 官方餐廳一覽（菜單・價位）</a><a href="https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/mobileorder.html" target="_blank" rel="noopener">📱 官方手機點餐說明</a></div>
       </div>
@@ -2016,7 +2031,7 @@ li.is-dim .show-name .show-info,li.is-off .show-name .show-info{color:#c3bcd2}
       <p class="muted" style="margin:6px 0 0">🍙 前一天晚上先買好（見 Day 3 晚上提醒），05:50 出門帶著路上吃，不另外列店家。</p>
       <p style="margin:12px 0 0;font-weight:900">午餐（園內・已訂 14:30）</p>
       <ul class="food-list">
-        <li class="shop"><b>Horizon Bay Restaurant（地平線海灣餐廳・發現港 Port Discovery）</b><span class="cat">西式排餐・自助取餐</span><span class="want">★ 已訂 14:30</span> <span class="meta">1/21（四）14:30 優先訂位・全員準時到・約 450 席</span><p>自己拿托盤選菜、櫃檯結帳。14:30 偏晚，上午先吃餃子狗、爆米花等點心墊肚子；14:00 Sparkling Jubilee Celebration 港灣秀看完再去；Dance the Globe! 為備選（挑 16:55，有空再看）。</p><details class="meal-fold" name="horizon-menu"><summary><span>🍽️ 中午菜單・推薦品項 ★</span><span class="chev">▾ 點開</span></summary><ul class="meal-opts">
+        <li class="shop"><a href="https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%B3%E3%83%99%E3%82%A4%E3%83%BB%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E6%9D%B1%E4%BA%AC%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC%E3%82%B7%E3%83%BC" target="_blank" rel="noopener">📍 Horizon Bay Restaurant（地平線海灣餐廳・發現港 Port Discovery）</a><span class="cat">西式排餐・自助取餐</span><span class="want">★ 已訂 14:30</span> <span class="meta">1/21（四）14:30 優先訂位・全員準時到・約 450 席</span><p>自己拿托盤選菜、櫃檯結帳。14:30 偏晚，上午先吃餃子狗、爆米花等點心墊肚子；14:00 Sparkling Jubilee Celebration 港灣秀看完再去；Dance the Globe! 為備選（挑 16:55，有空再看）。</p><details class="meal-fold" name="horizon-menu"><summary><span>🍽️ 中午菜單・推薦品項 ★</span><span class="chev">▾ 點開</span></summary><ul class="meal-opts">
             <li><b>主菜</b></li>
             <li><span class="want">★ 推薦</span> <b>香辣烤雞 ¥1,250</b> — 便宜大份、皮脆多汁，實食評價最好</li>
             <li><b>綜合炸海鮮拼盤 ¥1,480</b></li>
