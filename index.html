@@ -116,8 +116,8 @@ a{color:var(--blue)}
 .day:nth-child(2) .dateball{background:var(--blue)} .day:nth-child(3) .dateball{background:var(--mint)} .day:nth-child(4) .dateball{background:#e85298} .day:nth-child(5) .dateball{background:var(--yellow)} .day:nth-child(6) .dateball{background:var(--purple)}
 .day-img{width:100%;height:210px;object-fit:cover;display:block}
 .timeline{margin:12px 18px 6px;padding-left:18px;border-left:3px dotted #ffc2d6;list-style:none}
-.timeline li{position:relative;padding:0 0 14px 8px}
-.timeline li::before{content:"";position:absolute;left:-27px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--pink);border:3px solid var(--card)}
+.timeline>li{position:relative;padding:0 0 14px 8px}
+.timeline>li::before{content:"";position:absolute;left:-27px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--pink);border:3px solid var(--card)}
 .timeline b{font-size:15px}.timeline p{margin:2px 0 0;color:var(--muted);font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .chip{font-size:13px;background:var(--mint-soft);border:1px solid color-mix(in srgb,var(--mint) 25%,transparent);padding:5px 9px;border-radius:999px;font-weight:700}
@@ -665,7 +665,7 @@ body{
 .timebar span.blue{background:var(--blue-soft)}
 .timebar span.mint{background:var(--mint-soft)}
 .timeline{border-left:3px dotted #ff9fbe}
-.timeline li::before{background:var(--pink);border:2.5px solid var(--ink);width:11px;height:11px;left:-26px}
+.timeline>li::before{background:var(--pink);border:2.5px solid var(--ink);width:11px;height:11px;left:-26px}
 .tl-time{background:var(--ink);border-radius:7px;font-family:"DotGothic16","M PLUS Rounded 1c",sans-serif;font-weight:400;font-size:13px;padding:2px 9px}
 .tl-time.pink{background:#e91e63}
 .chip{border:1.5px solid rgba(29,36,51,.55);background:#fff}
@@ -934,6 +934,16 @@ html,body{overflow-x:clip}
 .kr-note{margin-top:2px}
 .gift-note p{margin:2px 0 0}
 @media(max-width:420px){.cp-thumb{width:46px;height:46px}.cp-link{padding:6px 10px}}
+
+/* === Edge-clipping fix: the timeline rail dot must only mark the
+       timeline's own nodes. Meal lists nested inside a timeline card
+       were inheriting that dot at left:-26px, so each menu row showed
+       a half dot sliced by the fold's overflow:hidden edge. === */
+.meal-opts li::before{content:none}
+summary>*{min-width:0}
+.chip,.move-cap{max-width:100%}
+.price,.beef,.book-tag,.want,.meal-opts .fast,.food-list .cat,.ds-list .area,
+.tbadge,.walk-badge,.proof,.cp-off,.svc-tag{max-width:100%;white-space:normal}
 </style>
 </head>
 <body>
