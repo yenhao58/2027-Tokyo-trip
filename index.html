@@ -852,9 +852,12 @@ html,body{overflow-x:clip}
   .ttable{font-size:12.5px}
   .ttable th,.ttable td{padding:7px 4px}
 }
+.day-tabs .tab-range br{display:none}
 @media(max-width:480px){
   .day-tabs button b{font-size:13.5px}
-  .day-tabs button span{font-size:9.5px;letter-spacing:-.04em}
+  .day-tabs button span{font-size:9px;letter-spacing:-.05em}
+  .day-tabs button{display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+  .day-tabs .tab-range br{display:block}
   #view-gifts .food-list .shop{padding-left:90px;min-height:98px}
   .gift-img{width:78px;height:78px}
 }
@@ -948,7 +951,7 @@ html,body{overflow-x:clip}
   </div>
 
   <div class="countdown" aria-label="出發倒數">
-    <div class="count-label"><b>離出發還有</b><span>2027/1/18 集合出發日</span></div>
+    <div class="count-label"><b>離出發還有</b><span>2027/1/18（一） 集合出發日</span></div>
     <div class="count-box"><b id="cd-d">--</b><span>天</span></div>
     <div class="count-box"><b id="cd-h">--</b><span>小時</span></div>
     <div class="count-box"><b id="cd-m">--</b><span>分鐘</span></div>
@@ -979,24 +982,24 @@ html,body{overflow-x:clip}
         <p class="kicker" style="color:var(--amber)">Important</p>
         <h3 style="font-size:19px;margin-top:4px">出發前最重要的事</h3>
         <ul class="checklist">
-          <li><i>1</i><span><b>SHIBUYA SKY 票還沒買</b> — 1/19 16:00 入場，1/4 23:00（台灣）開賣，先備 8 人護照。</span></li>
+          <li><i>1</i><span><b>SHIBUYA SKY 票還沒買</b> — 1/19（二） 16:00 入場，1/4 23:00（台灣）開賣，先備 8 人護照。</span></li>
           <li><i>2</i><span><b>迪士尼餐廳優先訂位</b> — 12/21 台灣時間 09:00（日本時間 10:00）開搶，先決定搶哪間。</span></li>
           <li><i>3</i><span><b>第一天先放行李</b> — 房東同意先放（入住 16:00–21:00），放完逛上野。</span></li>
-          <li><i>4</i><span><b>集合別遲到</b> — 1/18 02:45 子佑家集合，03:00 出發。</span></li>
+          <li><i>4</i><span><b>集合別遲到</b> — 1/18（一） 02:45 子佑家集合，03:00 出發。</span></li>
         </ul>
       </div>
     <details class="fold" id="skyliner-fold" style="margin-top:14px" name="one-open">
       <summary><span>🚄 Skyliner 購票策略｜去程刷臉・回程指定</span><span class="chev">▾ 點開</span></summary>
       <div class="fold-body">
-        <h4 class="chain-h" style="margin-top:2px">去程 1/18｜臉部辨識</h4>
+        <h4 class="chain-h" style="margin-top:2px">去程 1/18（一）｜臉部辨識</h4>
         <ul class="sky-list">
           <li><b>12/19 買 e-ticket 單程優惠票 ¥2,310／人</b>，拆三筆：酷航 T1 3 人＋3 人、虎航 T2 2 人，三位代表人各註冊臉部，兌換 QR code 截圖備用。</li>
           <li>當天三組電話聯絡<b>約好同一時間刷臉</b>（要在目標班次從 T1 發車前刷完才配同一班），代表人刷臉、同行者跟著過閘門，拿機器印的票照座位坐，3＋3 不保證坐一起。</li>
           <li>到京成上野<b>走人工窗口出站</b>。刷臉失敗用 QR＋護照去櫃檯換票；客滿自動配下一班，先到的在京成上野等。</li>
         </ul>
-        <h4 class="chain-h">回程 1/23｜網路預約指定班次</h4>
+        <h4 class="chain-h">回程 1/23（六）｜網路預約指定班次</h4>
         <ul class="sky-list">
-          <li><b>12/23 台灣時間 08:00 開賣</b>，京成網路預約訂 1/23 京成上野 <b>09:40 Skyliner 25 號</b>發車 8 席一筆，信用卡付特急券 ¥1,300／人；票是手機「ネットライナー券」畫面，沒有紙票。</li>
+          <li><b>12/23 台灣時間 08:00 開賣</b>，京成網路預約訂 1/23（六） 京成上野 <b>09:40 Skyliner 25 號</b>發車 8 席一筆，信用卡付特急券 ¥1,300／人；票是手機「ネットライナー券」畫面，沒有紙票。</li>
           <li>當天 <b>08:30–08:45 離開民宿</b>，每人刷 Suica 進站付基本運賃 ¥1,267，照指定座位坐；虎航 2 人空港第2航廈站先下（10:21）、酷航 6 人成田空港站下（10:24，週六班表）。</li>
           <li>拖到可在原班次發車前手機改下一班，<b>免費改 2 次</b>。</li>
         </ul>
@@ -1028,6 +1031,7 @@ html,body{overflow-x:clip}
         <li class="shop"><a href="https://www.google.com/maps/search/?api=1&query=CoCo%E5%A3%B1%E7%95%AA%E5%B1%8B" target="_blank" rel="noopener">📍 CoCo壱番屋（搜附近分店）</a><span class="cat">咖喱</span> <span class="meta">約 ¥800 起</span><p>自選辣度、飯量、配料的咖喱飯，想快速吃咖喱的保底</p> <span class="book-tag walk">不用訂位</span></li>
         <li class="shop"><a href="https://www.google.com/maps/search/?api=1&query=%E9%B3%A5%E8%B2%B4%E6%97%8F" target="_blank" rel="noopener">📍 鳥貴族（搜附近分店）</a><span class="cat">串燒居酒屋</span> <span class="meta">全品 ¥410 均一</span><p>¥410 均一價串燒，多人分食熱鬧</p> <span class="book-tag yes">✓ 可訂位</span></li>
         <li class="shop"><a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%82%A4%E3%82%BC%E3%83%AA%E3%83%A4" target="_blank" rel="noopener">📍 Saizeriya（搜附近分店）</a><span class="cat">家庭餐廳</span> <span class="meta">約 ¥500 起</span><p>平價義大利麵、披薩、焗烤＋飲料吧，吃膩和食時換口味，8 人座位好安排</p> <span class="book-tag walk">不用訂位</span></li>
+        <li class="shop"><a href="https://www.google.com/maps/search/?api=1&query=%E3%83%8B%E3%83%8F%E3%83%9E%E3%83%AB%E5%BC%81%E5%BD%93" target="_blank" rel="noopener">📍 ニハマル弁当（搜附近分店）</a><span class="cat">平價便當</span> <span class="meta">約 ¥320 起</span><p>東京共 2 間：新大久保店 24 小時・便當約 ¥320 起／南千住店 07:00–20:00</p> <span class="book-tag walk">不用訂位</span></li>
         </ul>
       </div>
     </details>
@@ -1099,11 +1103,11 @@ html,body{overflow-x:clip}
           <div class="cp-row"><div class="cp-main"><div class="cp-name">JAL DUTYFREE（T2）<span class="cp-off warn">預約 95 折</span></div><p>虎航 2 人 T2 用：官網預約 95 折。出發前 30 天至 2 天前預約，店內領貨付款。</p></div><a class="cp-link" href="https://www.jaldutyfree.com/shop/pages/lp_tc_2.aspx" target="_blank" rel="noopener">開券 ›</a></div>
         </div>
       </details>
-      <p class="cp-src">2026-12-13 查證，標日期者涵蓋 1/18–1/23，以現場為準。券圖：<a href="https://www.threads.com/@zhonglixueer/post/Dg3ot5Lj8m7" target="_blank" rel="noopener">Threads @zhonglixueer</a>、各店官方券頁。</p>
+      <p class="cp-src">2026-12-13 查證，標日期者涵蓋 1/18（一）–1/23（六），以現場為準。券圖：<a href="https://www.threads.com/@zhonglixueer/post/Dg3ot5Lj8m7" target="_blank" rel="noopener">Threads @zhonglixueer</a>、各店官方券頁。</p>
       </div>
     </details>
     <details class="fold" id="luggage-fold" name="one-open">
-      <summary><span>🧳 行李寄放｜最後一天 1/23 成田機場</span><span class="chev">▾ 點開</span></summary>
+      <summary><span>🧳 行李寄放｜最後一天 1/23（六） 成田機場</span><span class="chev">▾ 點開</span></summary>
       <div class="fold-body">
         <div class="lug-first warn" style="margin-top:2px">⚠️ <b>分航廈寄，不要跨航廈：</b>酷航 6 人 T1、虎航 2 人 T2，<b>13:45 開始返回成田站，以 15:00 回到各自航廈為目標</b>，領行李再報到。</div>
         <p style="margin:10px 0 0">🧑‍💼 <b>人工櫃檯</b>（非投幣櫃），憑收據領回。</p>
@@ -1123,7 +1127,7 @@ html,body{overflow-x:clip}
       </div>
     </details>
     <details class="fold" id="tax-fold" name="one-open">
-      <summary><span>🧾 退稅／海關檢查｜最後一天 1/23 成田機場</span><span class="chev">▾ 點開</span></summary>
+      <summary><span>🧾 退稅／海關檢查｜最後一天 1/23（六） 成田機場</span><span class="chev">▾ 點開</span></summary>
       <div class="fold-body">
         <div class="lug-item" style="margin-top:2px">
           <b>領行李後、託運前先辦</b>
@@ -1185,13 +1189,13 @@ html,body{overflow-x:clip}
       <span class="rs-note">路線示意，非實際地圖</span>
     </div>
     <nav class="day-tabs" aria-label="依日期跳到那一天">
-      <button type="button" data-daytab="top" class="active"><b>總覽</b><span>1/18–1/23</span></button>
-      <button type="button" data-daytab="day1"><b>第1天</b><span>1/18</span></button>
-      <button type="button" data-daytab="day2"><b>第2天</b><span>1/19</span></button>
-      <button type="button" data-daytab="day3"><b>第3天</b><span>1/20</span></button>
-      <button type="button" data-daytab="day4"><b>第4天</b><span>1/21</span></button>
-      <button type="button" data-daytab="day5"><b>第5天</b><span>1/22</span></button>
-      <button type="button" data-daytab="day6"><b>第6天</b><span>1/23</span></button>
+      <button type="button" data-daytab="top" class="active"><b>總覽</b><span class="tab-range">1/18（一）<br>–1/23（六）</span></button>
+      <button type="button" data-daytab="day1"><b>第1天</b><span>1/18（一）</span></button>
+      <button type="button" data-daytab="day2"><b>第2天</b><span>1/19（二）</span></button>
+      <button type="button" data-daytab="day3"><b>第3天</b><span>1/20（三）</span></button>
+      <button type="button" data-daytab="day4"><b>第4天</b><span>1/21（四）</span></button>
+      <button type="button" data-daytab="day5"><b>第5天</b><span>1/22（五）</span></button>
+      <button type="button" data-daytab="day6"><b>第6天</b><span>1/23（六）</span></button>
     </nav>
     <div class="itin-overview shown" id="itin-overview">
       <button class="ov-day" type="button" data-goto="day1"><span class="n">18<small>週一</small></span><span><b>第 1 天・先到入谷放行李，再逛上野</b><small>入谷民宿放行李 → 上野・阿美橫町 → 晚上秋葉原</small></span><span class="go">›</span></button>
@@ -1400,7 +1404,7 @@ html,body{overflow-x:clip}
             <li><b><a href="https://www.google.com/maps/place/%E3%82%AB%E3%82%B9%E3%83%90%E3%83%BB%E3%83%95%E3%83%BC%E3%83%89%E3%82%B3%E3%83%BC%E3%83%88/data=!4m2!3m1!1s0x60187d1ba6e3cacd:0x72e2e89a32d4cdcb" target="_blank" rel="noopener">📍 カスバ・フードコート（阿拉伯海岸）</a></b> — 咖哩飯約 ¥890 起，園內相對平價、座位多<span class="fast">平價</span> <span class="book-tag walk">不用訂位</span></li>
             <li><b><a href="https://www.google.com/maps/place/%E3%83%A6%E3%82%AB%E3%82%BF%E3%83%B3%E3%83%BB%E3%83%99%E3%83%BC%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E3%83%BB%E3%82%B0%E3%83%AA%E3%83%AB/data=!4m2!3m1!1s0x60187d102b79f70f:0xb2427f86a2be57b8" target="_blank" rel="noopener">📍 ユカタン・ベースキャンプ・グリル（失落河探險港）</a></b> — 飯碗套餐約 ¥1,580 起，園內吃得飽的平價正餐<span class="fast">平價</span> <span class="book-tag walk">不用訂位</span></li>
           </ul></details></div></li>
-        <li class="tl-node"><span class="tl-when ">晚上</span><span class="tl-dot" aria-hidden="true"></span><div class="tl-card"><b>夜間投影／離園 → 回<a class="place-link" href="https://www.google.com/maps/place/%E5%85%A5%E8%B0%B7%E9%A7%85/data=!4m2!3m1!1s0x60188e902109c2fb:0x1f5f8cecae8a4cf" target="_blank" rel="noopener">📍 入谷</a></b><p>1/21 完整表演時間見「迪士尼」專頁表演段，離園後照下面的交通膠囊搭車回入谷。</p><details class="meal-fold" name="one-open"><summary><span>🍽️ 晚餐・5 間</span><span class="chev">▾ 點開</span></summary><ul class="meal-opts">
+        <li class="tl-node"><span class="tl-when ">晚上</span><span class="tl-dot" aria-hidden="true"></span><div class="tl-card"><b>夜間投影／離園 → 回<a class="place-link" href="https://www.google.com/maps/place/%E5%85%A5%E8%B0%B7%E9%A7%85/data=!4m2!3m1!1s0x60188e902109c2fb:0x1f5f8cecae8a4cf" target="_blank" rel="noopener">📍 入谷</a></b><p>1/21（四） 完整表演時間見「迪士尼」專頁表演段，離園後照下面的交通膠囊搭車回入谷。</p><details class="meal-fold" name="one-open"><summary><span>🍽️ 晚餐・5 間</span><span class="chev">▾ 點開</span></summary><ul class="meal-opts">
             <li><b>園內吃完再離園</b> — 約 ¥1,200–2,800，照 App 看哪間排隊短就吃哪間，不要為了晚餐提早出園 <span class="book-tag walk">不用訂位</span></li>
             <li><b><a href="https://www.google.com/maps/place/%E7%A3%AF%E4%B8%B8%E6%B0%B4%E7%94%A3%20%E4%B8%8A%E9%87%8E6%E4%B8%81%E7%9B%AE%E5%BA%97/data=!4m2!3m1!1s0x60188e9f06c07007:0xf07cd22cc3e0be24" target="_blank" rel="noopener">📍 磯丸水産 上野店</a></b> — 回程順路，24 小時海鮮居酒屋，約 ¥1,000–1,999，玩到晚也不怕 <span class="book-tag yes">✓ 可訂位</span></li>
             <li><b><a href="https://www.google.com/maps/place/%E9%B3%A5%E9%81%93%E9%85%92%E5%A0%B4%20%E4%B8%8A%E9%87%8E%E6%9C%AC%E5%BA%97/data=!4m2!3m1!1s0x60188e9e56c3b5d1:0x31fbad19a1acb82b" target="_blank" rel="noopener">📍 鳥道酒場上野本店</a></b> — 上野燒鳥居酒屋，24 小時營業；20 歲以下不可入店<span class="price">💴 晚餐約 ¥2,000–3,000</span><span class="beef ok">✓ 燒鳥為主｜不吃牛也可以吃</span><span class="fast">深夜還開</span> <span class="book-tag yes">✓ 可訂位</span></li>
@@ -1548,10 +1552,10 @@ html,body{overflow-x:clip}
     </div>
 
     <div class="ds-alert">
-      <b>⚠️ 1/21 當天休止・停演（官方休止日曆已確認）— 這幾項不要排進必玩</b>
+      <b>⚠️ 1/21（四） 當天休止・停演（官方休止日曆已確認）— 這幾項不要排進必玩</b>
       <ul>
-        <li><b>地心探險之旅</b>（神秘島）— 2027/1/8–3/8 休止，1/21 玩不到。同區改玩海底兩萬哩。</li>
-        <li><b>Believe! Sea of Dreams（堅信！～夢想之海～）</b>夜間秀 — 2027/1/6–2/4 停演，1/21 沒有這場。晚上改看 Sparkling Jubilee Night 投影（見下方表演）。</li>
+        <li><b>地心探險之旅</b>（神秘島）— 2027/1/8–3/8 休止，1/21（四） 玩不到。同區改玩海底兩萬哩。</li>
+        <li><b>Believe! Sea of Dreams（堅信！～夢想之海～）</b>夜間秀 — 2027/1/6–2/4 停演，1/21（四） 沒有這場。晚上改看 Sparkling Jubilee Night 投影（見下方表演）。</li>
         <li><b>迪士尼海洋電氣化鐵路</b>（美國海濱／發現港兩站）— 1/8–2/10 休止，園內移動改走路。</li>
         <li><b>愛麗兒的遊樂場</b>（美人魚礁湖）— 1/5–2/15 休止。</li>
         <li><b>Restaurant Sakura 餐廳櫻、Waterside Terrace</b> — 1/6–6/30 休止，不要訂、不要排。</li>
@@ -1574,7 +1578,7 @@ html,body{overflow-x:clip}
       </div>
     </details>
 
-    <details class="fold" name="one-open"><summary><span>🎢 1/21 必玩清單</span><span class="chev">▾ 點開</span></summary>
+    <details class="fold" name="one-open"><summary><span>🎢 1/21（四） 必玩清單</span><span class="chev">▾ 點開</span></summary>
       <div class="fold-body"><ul class="ds-list">
         <li><b>安娜與艾莎的冰雪之旅</b><span class="area">夢幻泉鄉</span><p>全園排隊王。一入園先在 App 看 DPA／Standby Pass 狀況，搶不到就開園直衝。</p></li>
         <li><b>彼得潘的夢幻島冒險</b><span class="area">夢幻泉鄉</span><p>3D 飛行冒險，和冰雪之旅一起規劃 Pass 順序，兩項都想玩的話先搶冰雪。</p></li>
@@ -1678,7 +1682,7 @@ html,body{overflow-x:clip}
     <details class="fold" name="one-open"><summary><span>🧭 入園動線建議（含 05:50 出發・車程算法）</span><span class="chev">▾ 點開</span></summary>
       <div class="fold-body">
         <div style="background:#fff7d6;border:2px solid #ffcf4d;border-radius:16px;padding:13px 14px;margin-bottom:6px">
-          <p style="margin:0;font-size:16px;line-height:1.45"><b>🚪 1/21 早上 05:50 從入谷民宿出發</b></p>
+          <p style="margin:0;font-size:16px;line-height:1.45"><b>🚪 1/21（四） 早上 05:50 從入谷民宿出發</b></p>
           <p style="margin:5px 0 0;font-size:14px;line-height:1.65">車程約 1 小時 5 分 – 1 小時 20 分，約 <b>07:00–07:10 到安檢／北入口排隊</b>；09:00 是表訂開園、可能提前放行，入園後立刻操作 App，不要等 09:00。早餐前一晚買好帶著吃。</p>
           <p style="margin:9px 0 0;font-size:13.5px;font-weight:900;color:#92400e">🧮 車程約 1 小時 5 分 – 1 小時 20 分（含等車與轉乘，以當天班次為準）</p>
           <ul style="margin:5px 0 0;padding-left:18px;font-size:13.5px;line-height:1.7">
@@ -1706,7 +1710,7 @@ html,body{overflow-x:clip}
       </ol></div>
     </details>
 
-    <details class="fold" name="one-open"><summary><span>🎭 1/21 表演時間</span><span class="chev">▾ 點開</span></summary>
+    <details class="fold" name="one-open"><summary><span>🎭 1/21（四） 表演時間</span><span class="chev">▾ 點開</span></summary>
       <div class="fold-body">
       <p style="margin:0;font-size:14px;line-height:1.65"><b>海洋沒有沿路遊行</b>，只有港灣秀與舞台秀。時間以當天 App 為準，可能因天氣變更。</p>
       <ul class="ds-list">
@@ -1722,9 +1726,9 @@ html,body{overflow-x:clip}
 
     <details class="fold" name="one-open"><summary><span>🍽️ 餐廳總表：吃什麼・價位・訂位・營業時間（依港口分區）</span><span class="chev">▾ 點開</span></summary>
       <div class="fold-body">
-        <p style="margin:0;font-size:14.5px;line-height:1.7"><b>先決定訂位策略（1/21 當天，園區 09:00–21:00）：</b></p>
+        <p style="margin:0;font-size:14.5px;line-height:1.7"><b>先決定訂位策略（1/21（四） 當天，園區 09:00–21:00）：</b></p>
         <ul class="ds-list">
-          <li><b>① 優先訂位 Priority Seating（1/21 可搶 5 間：正餐 4 間＋酒廊 1 間）</b><p>到店優先帶位、少等（非保證有位）。<b>2026/12/21 台灣時間 09:00（日本時間 10:00）開搶</b>訂 1/21，開放到前一天日本時間 20:59（台灣時間 19:59）；當天日本時間 09:00 App 釋出名額、日本時間 10:00 起現場登記。<b>5 人以上可能分桌</b>（一次最多 8 人）。官方共 6 間，扣掉 1/21 休止的 Restaurant Sakura，實際能搶 5 間。</p></li>
+          <li><b>① 優先訂位 Priority Seating（1/21（四） 可搶 5 間：正餐 4 間＋酒廊 1 間）</b><p>到店優先帶位、少等（非保證有位）。<b>2026/12/21 台灣時間 09:00（日本時間 10:00）開搶</b>訂 1/21（四），開放到前一天日本時間 20:59（台灣時間 19:59）；當天日本時間 09:00 App 釋出名額、日本時間 10:00 起現場登記。<b>5 人以上可能分桌</b>（一次最多 8 人）。官方共 6 間，扣掉 1/21（四） 休止的 Restaurant Sakura，實際能搶 5 間。</p></li>
           <li><b>② 手機點餐 Disney Mobile Order（不用訂位，入園後用）</b><p>入園後 App 選店＋時段先付款，到時按「I'm Here」取餐。</p></li>
           <li><b>③ 現場排隊（不能訂、不能手機點餐的店）</b><p>直接排隊。</p></li>
         </ul>
@@ -1735,7 +1739,7 @@ html,body{overflow-x:clip}
           <div class="rname">Ristorante di Canaletto <span class="hot">★ 第一志願・超熱門</span></div>
           <div class="rest-facts">
             <div><span class="k">吃什麼</span><span class="v">義大利料理・桌邊服務 ：運河旁貴族宅邸風餐廳，招牌是 窯烤披薩 和 義大利麵 （海鮮番茄奶油黑麵條、肉醬寬管麵約 ¥2,200）</span></div>
-            <div><span class="k">價位</span><span class="v">主餐約 <b>¥2,200–2,800</b>；25 週年特別義大利麵套餐 <b>¥4,200</b>、特別套餐 <b>¥6,200</b>（2026/12/26 起販售，1/21 吃得到）。一人抓 ¥2,200–6,200。</span></div>
+            <div><span class="k">價位</span><span class="v">主餐約 <b>¥2,200–2,800</b>；25 週年特別義大利麵套餐 <b>¥4,200</b>、特別套餐 <b>¥6,200</b>（2026/12/26 起販售，1/21（四） 吃得到）。一人抓 ¥2,200–6,200。</span></div>
             <div><span class="k book">訂位</span><span class="v">優先訂位（12/21 台灣 09:00／日本 10:00 搶）・先訂位</span></div>
           </div>
         </div>
@@ -1777,12 +1781,12 @@ html,body{overflow-x:clip}
           <div class="rname">Teddy Roosevelt Lounge（泰迪羅斯福酒廊）</div>
           <div class="rest-facts">
             <div><span class="k">吃什麼</span><span class="v">酒廊・輕食飲料 ：S.S. Columbia 號 C 甲板，不是正餐。適合下午坐下來休息、喝一杯，不取代午晚餐</span></div>
-            <div><span class="k">價位</span><span class="v">三明治拼盤 <b>¥2,800</b>、莓果聖代 <b>¥2,200</b>（販售期 2026/11/1–2027/3/31，1/21 吃得到）、原創雞尾酒 <b>¥1,800</b>、無酒精飲料約 ¥1,050。</span></div>
+            <div><span class="k">價位</span><span class="v">三明治拼盤 <b>¥2,800</b>、莓果聖代 <b>¥2,200</b>（販售期 2026/11/1–2027/3/31，1/21（四） 吃得到）、原創雞尾酒 <b>¥1,800</b>、無酒精飲料約 ¥1,050。</span></div>
             <div><span class="k book">訂位</span><span class="v">優先訂位（12/21 台灣 09:00／日本 10:00 搶）・先訂位・一次最多 8 人，5 人以上可能分桌</span></div>
           </div>
         </div>
         <div class="rest-item rest-closed">
-          <div class="rname">Restaurant Sakura（餐廳櫻） <span class="tbadge red">✕ 1/21 休止・不要排</span></div>
+          <div class="rname">Restaurant Sakura（餐廳櫻） <span class="tbadge red">✕ 1/21（四） 休止・不要排</span></div>
           <div class="rest-facts">
             <div><span class="k">吃什麼</span><span class="v">日式定食 ：和牛壽喜燒飯、天婦羅飯、海鮮飯等重箱定食，平時約 ¥2,900–3,000</span></div>
             <div><span class="k">價位</span><span class="v">平時約 ¥2,900–3,000。</span></div>
@@ -1908,7 +1912,7 @@ html,body{overflow-x:clip}
       <div class="fold-body">
       <ul class="checklist" style="margin-top:0">
         <li><i>✓</i><span><b>去程 Skyliner（6：2）刷臉：</b>酷航 6 人 T1、虎航 2 人 T2 上同一班，京成上野會合，轉日比谷線到入谷放行李。購票與刷臉細節見首頁「Skyliner 購票策略」專區。</span></li>
-        <li><i>✓</i><span><b>回程 Skyliner 網路預約指定班次：</b>1/23 京成上野 09:40 Skyliner 25 號發車 8 席一筆（10:21 空港第2航廈、10:24 成田空港，週六班表），當天刷 Suica 進站、照指定座位坐；到機場先寄行李再去成田山（酷航 T1 4F、虎航 T2 3F），13:45 開始返回成田站，以 15:00 回到各自航廈為目標，領行李再報到。</span></li>
+        <li><i>✓</i><span><b>回程 Skyliner 網路預約指定班次：</b>1/23（六） 京成上野 09:40 Skyliner 25 號發車 8 席一筆（10:21 空港第2航廈、10:24 成田空港，週六班表），當天刷 Suica 進站、照指定座位坐；到機場先寄行李再去成田山（酷航 T1 4F、虎航 T2 3F），13:45 開始返回成田站，以 15:00 回到各自航廈為目標，領行李再報到。</span></li>
         <li><i>!</i><span><b>8 人同行：</b>集合點先講好，移動時不要分散。</span></li>
       </ul>
       </div>
@@ -1919,7 +1923,7 @@ html,body{overflow-x:clip}
       <p class="kicker">Base camp · Airbnb</p>
       <h2 style="font-size:24px;margin-top:4px"><a class="place-link" href="https://www.google.com/maps/place/Your%20Tokyo%20Iriya/data=!4m2!3m1!1s0x60188e9144b4856f:0x19c8383b56842fbc" target="_blank" rel="noopener">📍 YOUR TOKYO IRIYA</a> — 整棟公寓｜3 個獨立空間｜淺草・上野</h2>
       <p class="muted" style="margin-top:6px">台東區入谷，整棟 8 人獨享，自助入住。</p>
-      <div class="pills" style="margin-top:10px"><span class="pill mint">入谷站步行約 7 分鐘</span><span class="pill">入住 16:00–21:00・退房 10:00 前</span></div>
+      <div class="pills" style="margin-top:10px"><span class="pill mint">入谷站步行約 7 分鐘</span><span class="pill">入住 1/18（一）16:00–21:00・退房 1/23（六）10:00 前</span></div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px">
         <a class="pill-link" style="font-size:14px;padding:8px 14px;background:#ffe4ee;border-color:#ffc2d6;color:#b91c4f" href="https://www.airbnb.com.tw/rooms/1740580454363418821?unique_share_id=4b8eb767-2b3d-4d1b-bffb-c8e51b58172a&viralityEntryPoint=1&s=76&source_impression_id=p3_1796895004_P3FvVa4ABHbcCvbV" target="_blank" rel="noopener">🏠 Airbnb 房源頁面</a>
       </div>
@@ -1965,7 +1969,7 @@ html,body{overflow-x:clip}
           <div class="shop"><a href="https://www.google.com/maps/place/%E3%81%8A%E3%81%9D%E3%82%8C%E5%85%A5%E8%B0%B7%E3%81%AE%E3%82%84%E3%81%A3%E3%81%B1%E3%82%8A%E3%82%84%E3%81%8D%E3%81%A8%E3%82%93/data=!4m2!3m1!1s0x60188f72d7a25a8d:0x4adc0cb910cc5ba5" target="_blank" rel="noopener">📍 おそれ入谷のやっぱりやきとん</a> <span class="walk-badge">🚶 從民宿走路約 2 分鐘・最近</span> <span class="meta">週一–五 17:00–翌 3:00・週六 15:00–翌 3:00・週日 15:00–0:00</span><p>在地常客多的烤豬肉串居酒屋，一人約 ¥2,000–3,000</p></div>
           <div class="shop"><a href="https://www.google.com/maps/place/%E5%B0%8F%E9%A6%99%E6%B8%AF/data=!4m2!3m1!1s0x60188e8fdfafd4a1:0xd02fef47bbb765f8" target="_blank" rel="noopener">📍 小香港</a> <span class="walk-badge">🚶 從民宿走路約 8 分鐘</span> <span class="meta">週一–六 11:00–15:00・17:00–23:00・週日休</span><p>入谷站旁的中華料理，唐揚雞、炒飯，定食約 ¥1,000 起，想換口味或吃晚一點來這間</p></div>
           <div class="shop"><a href="https://www.google.com/maps/place/%E5%A4%A7%E8%A1%86%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%81%9C%E3%81%A3%E3%81%93%E3%81%86%E3%81%A1%E3%82%87%E3%81%86%20%E5%85%A5%E8%B0%B7%E5%BA%97/data=!4m2!3m1!1s0x60188e8e9a80eed5:0x49b0205fcb0455f7" target="_blank" rel="noopener">📍 大眾居酒屋 ぜっこうちょう 入谷店</a> <span class="walk-badge">🚶 從民宿走路約 13 分鐘</span> <span class="meta">16:00–翌 1:00・週五、六到翌 3:00・週日 14:00 起（營業時間來源不一，出發前確認）</span><p>刺身、燒鳥、關東煮都有，約 ¥3,000–4,000</p></div>
-          <div class="shop"><a href="https://www.google.com/maps/place/%E7%A3%AF%E4%B8%B8%E6%B0%B4%E7%94%A3%20%E6%B5%85%E8%8D%89%E6%96%B0%E4%BB%B2%E8%A6%8B%E4%B8%96%E9%80%9A%E3%82%8A%E5%BA%97/data=!4m2!3m1!1s0x60188ec09c51ef23:0x676ebccabff2c9d0" target="_blank" rel="noopener">📍 磯丸水產 淺草新仲見世通り店</a> <span class="walk-badge">🚶 從民宿走路約 16 分鐘</span> <span class="meta">10:00–翌 5:00</span><p>適合 1/20 在淺草玩到很晚、回程順路吃 同區<a href="https://www.google.com/maps/place/%E9%B3%A5%E8%B2%B4%E6%97%8F%20%E6%B5%85%E8%8D%89%E5%BA%97/data=!4m2!3m1!1s0x60188ec6bfc83633:0x9b81cf42d0b57de6" target="_blank" rel="noopener">鳥貴族 淺草店</a></p></div>
+          <div class="shop"><a href="https://www.google.com/maps/place/%E7%A3%AF%E4%B8%B8%E6%B0%B4%E7%94%A3%20%E6%B5%85%E8%8D%89%E6%96%B0%E4%BB%B2%E8%A6%8B%E4%B8%96%E9%80%9A%E3%82%8A%E5%BA%97/data=!4m2!3m1!1s0x60188ec09c51ef23:0x676ebccabff2c9d0" target="_blank" rel="noopener">📍 磯丸水產 淺草新仲見世通り店</a> <span class="walk-badge">🚶 從民宿走路約 16 分鐘</span> <span class="meta">10:00–翌 5:00</span><p>適合 1/20（三） 在淺草玩到很晚、回程順路吃 同區<a href="https://www.google.com/maps/place/%E9%B3%A5%E8%B2%B4%E6%97%8F%20%E6%B5%85%E8%8D%89%E5%BA%97/data=!4m2!3m1!1s0x60188ec6bfc83633:0x9b81cf42d0b57de6" target="_blank" rel="noopener">鳥貴族 淺草店</a></p></div>
           <div class="shop"><a href="https://www.google.com/maps/place/%E7%84%BC%E8%82%89%20%E5%86%B7%E9%BA%BA%20%E3%81%A6%E3%81%A3%E3%81%A1%E3%82%83%E3%82%93%20%E4%B8%8A%E9%87%8E%E5%BA%97/data=!4m2!3m1!1s0x60188d3c16abcb8d:0x4401e0a59298589d" target="_blank" rel="noopener">📍 焼肉 冷麺 てっちゃん 上野店</a> <span class="walk-badge">🚶 從民宿走路約 30 分鐘</span> <span class="meta">週一–六 18:00–翌 2:00・週日、假日 15:00–23:00</span><p>宵夜燒烤：招牌牛內臟拼盤、黑冷麵，套餐含飲料放題 <span class="price">💴 內臟拼盤 ¥1,050／套餐 ¥4,800</span><span class="beef ok">✓ 有雞肉｜不吃牛也可以吃</span> <span class="book-tag yes">✓ 可訂位</span></p></div>
           <div class="shop"><a href="https://www.google.com/maps/place/%E7%84%BC%E8%82%89%E3%81%93%E3%81%93%E3%81%8B%E3%82%89%20%E4%B8%8A%E9%87%8E%E5%BA%97/data=!4m2!3m1!1s0x60188d514c774689:0xaf005366be8a2d89" target="_blank" rel="noopener">📍 焼肉ここから 上野店</a> <span class="walk-badge">🚶 從民宿走路約 30 分鐘</span> <span class="meta">週一–六 17:00–翌 5:00・週日、假日 17:00–23:00</span><p>宵夜燒烤：招牌超厚切牛舌、橫膈膜、牛內臟；午夜後進店加 5% <span class="price">💴 約 ¥6,000–7,999</span><span class="beef ok">✓ 有豬肉・雞肉｜不吃牛也可以吃</span> <span class="book-tag yes">✓ 可訂位</span></p></div>
           <div class="shop"><a href="https://www.google.com/maps/place/%E6%97%A5%E5%90%89%E5%B1%8B%20%E4%B8%8A%E9%87%8E2%E5%8F%B7%E5%BA%97/data=!4m2!3m1!1s0x60188f000b5a60e3:0xb3ce787be305be77" target="_blank" rel="noopener">📍 日吉屋 上野店</a> <span class="walk-badge">🚶 從民宿走路約 30 分鐘</span> <span class="meta">11:30–翌 5:00</span><p>晚餐約 ¥2,000</p></div>
@@ -1997,7 +2001,7 @@ html,body{overflow-x:clip}
     </div>
 
     <div class="card food-cat" id="food-day1" style="margin-bottom:14px">
-      <p class="kicker">Day 1 · 1/18</p>
+      <p class="kicker">Day 1 · 1/18（一）</p>
       <h3>上野・阿美橫町・秋葉原</h3>
       <p style="margin:12px 0 0;font-weight:900">午餐（放完行李後・上野・阿美橫町）</p>
       <ul class="food-list">
@@ -2033,7 +2037,7 @@ html,body{overflow-x:clip}
     </div>
 
     <div class="card food-cat" id="food-day2" style="margin-bottom:14px">
-      <p class="kicker" style="color:var(--amber)">Day 2 · 1/19</p>
+      <p class="kicker" style="color:var(--amber)">Day 2 · 1/19（二）</p>
       <h3>池袋・新宿・澀谷</h3>
       <p style="margin:12px 0 0;font-weight:900">早餐（入谷・上野一帶）</p>
       <ul class="food-list">
@@ -2068,7 +2072,7 @@ html,body{overflow-x:clip}
     </div>
 
     <div class="card food-cat" id="food-day3" style="margin-bottom:14px">
-      <p class="kicker" style="color:var(--blue)">Day 3 · 1/20</p>
+      <p class="kicker" style="color:var(--blue)">Day 3 · 1/20（三）</p>
       <h3>淺草・隅田川・晴空塔</h3>
       <p style="margin:12px 0 0;font-weight:900">早餐（入谷・上野／淺草）</p>
       <ul class="food-list">
@@ -2105,7 +2109,7 @@ html,body{overflow-x:clip}
     </div>
 
     <div class="card food-cat" id="food-day4" style="margin-bottom:14px">
-      <p class="kicker" style="color:var(--mint)">Day 4 · 1/21</p>
+      <p class="kicker" style="color:var(--mint)">Day 4 · 1/21（四）</p>
       <h3>迪士尼海洋（園內為主）</h3>
       <p style="margin:12px 0 0;font-weight:900">早餐</p>
       <p class="muted" style="margin:6px 0 0">🍙 前一天晚上先買好（見 Day 3 晚上提醒），05:50 出門帶著路上吃，不另外列店家。</p>
@@ -2126,7 +2130,7 @@ html,body{overflow-x:clip}
     </div>
 
     <div class="card food-cat" id="food-day5" style="margin-bottom:14px">
-      <p class="kicker" style="color:var(--purple)">Day 5 · 1/22</p>
+      <p class="kicker" style="color:var(--purple)">Day 5 · 1/22（五）</p>
       <h3>東京車站・丸之內・銀座</h3>
       <p style="margin:12px 0 0;font-weight:900">早餐（東京車站・丸之內）</p>
       <ul class="food-list">
@@ -2164,7 +2168,7 @@ html,body{overflow-x:clip}
     </div>
 
     <div class="card food-cat" id="food-day6" style="margin-bottom:14px">
-      <p class="kicker" style="color:#991b1b">Day 6 · 1/23</p>
+      <p class="kicker" style="color:#991b1b">Day 6 · 1/23（六）</p>
       <h3>成田山表參道・成田機場</h3>
       <p style="margin:12px 0 0;font-weight:900">早餐（入谷・上野一帶）</p>
       <ul class="food-list">
@@ -2369,7 +2373,7 @@ html,body{overflow-x:clip}
         <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>電子機票 / 訂位資訊</b><small>酷航 TR866・TR875 或虎航 IT200・IT203，依自己那組存好截圖</small></span></label>
         <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>迪士尼海洋門票</b><small>票券與官方 App 先準備好、登入確認</small></span></label>
         <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>住宿訂房資訊</b><small>YOUR TOKYO IRIYA（入谷）地址、自助入住方式與 Airbnb 訂單存手機</small></span></label>
-        <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>SHIBUYA SKY 預約</b><small>1/19 16:00 左右入場時段預約確認 / 截圖（訂好後再勾）</small></span></label>
+        <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>SHIBUYA SKY 預約</b><small>1/19（二） 16:00 左右入場時段預約確認 / 截圖（訂好後再勾）</small></span></label>
       </div>
     </div>
 
@@ -2420,17 +2424,17 @@ html,body{overflow-x:clip}
     <div class="card">
       <h3 style="font-size:18px">🏠 出門前最後確認</h3>
       <div class="pack-list">
-        <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>1/18 凌晨 02:45 子佑家集合・03:00 出發</b><small>鬧鐘先設好，不要各自前往機場</small></span></label>
+        <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>1/18（一） 凌晨 02:45 子佑家集合・03:00 出發</b><small>鬧鐘先設好，不要各自前往機場</small></span></label>
         <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>航空公司線上報到</b><small>出發前 48 小時起辦，登機證存手機；先確認行李額度</small></span></label>
         <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>行李重量 / 託運規定</b><small>依自己航空公司的規定再確認一次</small></span></label>
         <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>家裡門窗・電源・瓦斯</b><small>離家前巡一遍</small></span></label>
         <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>隨身包再檢查一次</b><small>護照、手機、VJW、錢、行動電源都在隨身包</small></span></label>
-        <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>行李安排有想好</b><small>1/18 民宿先放；1/23 成田分航廈寄放（見首頁）</small></span></label>
+        <label class="pack-item"><input type="checkbox" class="pack-check"><span class="box"></span><span class="txt"><b>行李安排有想好</b><small>1/18（一） 民宿先放；1/23（六） 成田分航廈寄放（見首頁）</small></span></label>
       </div>
     </div>
   </section>
 
-  <footer>阿滴榖們的奇幻漂流 ・ 2027.01.18–23 ・ 8 人同行  🌸</footer>
+  <footer>阿滴榖們的奇幻漂流 ・ 2027.01.18（一）–01.23（六） ・ 8 人同行  🌸</footer>
 </div>
 <nav class="bottom-nav" aria-label="頁面切換">
   <button class="bnav-btn active" data-view="home" type="button"><span class="ico">🏠</span><span class="lbl">首頁</span></button>
@@ -2462,7 +2466,7 @@ html,body{overflow-x:clip}
   <div class="w-title">阿滴榖們的奇幻漂流</div>
   <div class="w-big"><span id="w-days">--</span><small> 天後出發</small></div>
   <div class="w-sub">2027/1/18（一）– 1/23（六）・ 8 人<br>酷航 6 人 ・ 虎航 2 人 ・ 住 YOUR TOKYO IRIYA</div>
-  <div class="w-rows"><span>🕒 1/18 凌晨 02:45 子佑家集合・03:00 出發</span><span>🌊 1/21 迪士尼海洋（門票已買）</span></div>
+  <div class="w-rows"><span>🕒 1/18（一） 凌晨 02:45 子佑家集合・03:00 出發</span><span>🌊 1/21（四） 迪士尼海洋（門票已買）</span></div>
 </section>
 
 <script>
@@ -2663,12 +2667,12 @@ document.querySelectorAll('.anchor-row a').forEach(function(a){
 /* ---- Today mode: auto-show today's plan, next stop and meeting time by device date ---- */
 (function(){
   var DAYS=[
-    {id:'day1',d:'2027-01-18',label:'第 1 天・抵達日：入谷放行李 → 上野 → 秋葉原',meet:'🕒 集合時間：02:45 子佑家集合・03:00 出發',stops:[[165,'02:45 子佑家集合'],[180,'03:00 出發'],[720,'成田搭 Skyliner'],[810,'入谷民宿放行李'],[870,'上野・阿美橫町'],[1080,'秋葉原'],[1140,'秋葉原晚餐'],[1290,'晚餐後回入谷']]},
-    {id:'day2',d:'2027-01-19',label:'第 2 天・池袋 → 新宿 → 澀谷 SKY',meet:'🕒 出發：早上從入谷出門',stops:[[510,'早上出發'],[570,'池袋'],[780,'新宿'],[960,'16:00 澀谷・SHIBUYA SKY'],[1110,'澀谷晚餐'],[1320,'回入谷休息']]},
-    {id:'day3',d:'2027-01-20',label:'第 3 天・淺草寺 → 隅田川 → 晴空塔',meet:'🕒 出發：早上從入谷出門',stops:[[540,'早上出發'],[570,'淺草寺・雷門'],[810,'晴空塔'],[1080,'淺草晚餐'],[1230,'回民宿前買隔天早餐'],[1290,'回入谷休息']]},
-    {id:'day4',d:'2027-01-21',label:'第 4 天・東京迪士尼海洋 🌊',meet:'🕒 出發：05:50 從入谷民宿出發・約 07:00–07:10 到安檢／北入口排隊（南入口停用，先停車場大樓 1 樓安檢）',stops:[[350,'05:50 從民宿出發'],[425,'約 07:00–07:10 到安檢／北入口排隊'],[540,'09:00 表訂開園（可能提前放行）'],[720,'園區自由探索'],[1200,'晚間表演・煙火'],[1320,'離園回上野晚餐'],[1410,'回入谷休息']]},
-    {id:'day5',d:'2027-01-22',label:'第 5 天・東京車站 → 銀座',meet:'🕒 出發：睡飽再從入谷出門',stops:[[570,'早上出發'],[600,'東京車站・丸之內'],[810,'銀座'],[1110,'銀座晚餐'],[1260,'銀座宵夜'],[1380,'回入谷休息']]},
-    {id:'day6',d:'2027-01-23',label:'第 6 天・成田山 → 返程',meet:'🕒 出發：08:30–08:45 離開民宿・搭京成上野 09:40 Skyliner 25 號（10:21 T2、10:24 T1）・13:45 返回車站，15:00 回到各自航廈',stops:[[525,'08:30–08:45 離開民宿'],[580,'09:40 Skyliner 25 號'],[660,'成田山・表參道'],[825,'13:45 返回成田站'],[900,'15:00 回到各自航廈辦登機']],end:'今天的行程差不多結束了，<b>先領行李、退稅，再託運準備登機返台</b>。'}
+    {id:'day1',d:'2027-01-18',label:'第 1 天・1/18（一）・抵達日：入谷放行李 → 上野 → 秋葉原',meet:'🕒 集合時間：02:45 子佑家集合・03:00 出發',stops:[[165,'02:45 子佑家集合'],[180,'03:00 出發'],[720,'成田搭 Skyliner'],[810,'入谷民宿放行李'],[870,'上野・阿美橫町'],[1080,'秋葉原'],[1140,'秋葉原晚餐'],[1290,'晚餐後回入谷']]},
+    {id:'day2',d:'2027-01-19',label:'第 2 天・1/19（二）・池袋 → 新宿 → 澀谷 SKY',meet:'🕒 出發：早上從入谷出門',stops:[[510,'早上出發'],[570,'池袋'],[780,'新宿'],[960,'16:00 澀谷・SHIBUYA SKY'],[1110,'澀谷晚餐'],[1320,'回入谷休息']]},
+    {id:'day3',d:'2027-01-20',label:'第 3 天・1/20（三）・淺草寺 → 隅田川 → 晴空塔',meet:'🕒 出發：早上從入谷出門',stops:[[540,'早上出發'],[570,'淺草寺・雷門'],[810,'晴空塔'],[1080,'淺草晚餐'],[1230,'回民宿前買隔天早餐'],[1290,'回入谷休息']]},
+    {id:'day4',d:'2027-01-21',label:'第 4 天・1/21（四）・東京迪士尼海洋 🌊',meet:'🕒 出發：05:50 從入谷民宿出發・約 07:00–07:10 到安檢／北入口排隊（南入口停用，先停車場大樓 1 樓安檢）',stops:[[350,'05:50 從民宿出發'],[425,'約 07:00–07:10 到安檢／北入口排隊'],[540,'09:00 表訂開園（可能提前放行）'],[720,'園區自由探索'],[1200,'晚間表演・煙火'],[1320,'離園回上野晚餐'],[1410,'回入谷休息']]},
+    {id:'day5',d:'2027-01-22',label:'第 5 天・1/22（五）・東京車站 → 銀座',meet:'🕒 出發：睡飽再從入谷出門',stops:[[570,'早上出發'],[600,'東京車站・丸之內'],[810,'銀座'],[1110,'銀座晚餐'],[1260,'銀座宵夜'],[1380,'回入谷休息']]},
+    {id:'day6',d:'2027-01-23',label:'第 6 天・1/23（六）・成田山 → 返程',meet:'🕒 出發：08:30–08:45 離開民宿・搭京成上野 09:40 Skyliner 25 號（10:21 T2、10:24 T1）・13:45 返回車站，15:00 回到各自航廈',stops:[[525,'08:30–08:45 離開民宿'],[580,'09:40 Skyliner 25 號'],[660,'成田山・表參道'],[825,'13:45 返回成田站'],[900,'15:00 回到各自航廈辦登機']],end:'今天的行程差不多結束了，<b>先領行李、退稅，再託運準備登機返台</b>。'}
   ];
   function render(){
     var title=document.getElementById('today-title'), next=document.getElementById('today-next'), meet=document.getElementById('today-meet'), stopsEl=document.getElementById('today-stops'), btn=document.getElementById('today-goto');
